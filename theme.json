@@ -1,0 +1,26 @@
+{
+  "_inherit": true,
+  "_cards": true,
+  "_variables": {
+    "@greenColor": "#61a729",
+    "@text": "#4c4c4c"
+  },
+  "customStyles": [
+    {
+      "cssRef": "theme.css",
+      "classRef": "my-theme"
+    }
+  ],
+  "color": "@text",
+  "fontSize": "12px",
+  "object": {
+    "title": {
+      "main": {
+        "fontSize": "16px"
+      }
+    }
+  },
+  "dataColors": {
+    "primaryColor": "@greenColor"
+  }
+}

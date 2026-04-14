@@ -1,0 +1,47 @@
+.qv-card.printing-live-card
+  .printing-live-content
+  .qvt-sheet:not(.qv-custom-size),
+.qv-client.qv-card #qv-stage-container .qvt-sheet:not(.qv-custom-size),
+.qv-client.qv-card
+  .qv-story-sheet
+  .sheet-container
+  .qvt-sheet:not(.qv-custom-size) {
+  background-color: #ffffff;
+}
+
+[tid="header.row"]:not(.last-top-row) {
+  display: none;
+}
+
+th.cell.ng-scope.header.top,
+th.cell.ng-scope.header.empty.left-meta.bottom-meta {
+  background: #d5e0f7;
+  color: #000000;
+  font-weight: bold;
+  min-height: 1.2rem;
+}
+
+.qv-st-header tr:nth-child(1) {
+  background: #d5e0f7;
+  /* color: #000000;
+  font-weight: bold; */
+}
+
+.qv-st-header tr:nth-child(1) th {
+  background: #d5e0f7;
+  color: #000000 !important;
+  font-weight: bold;
+}
+
+.qv-st-header tr:nth-child(1) th div {
+  min-height: 2rem;
+}
+
+header.thin {
+  display: none !important;
+}
+.qv-st-header tr:nth-child(1) .qv-st-value-overflow {
+  display: flex;
+  justify-content: right;
+  align-items: center;
+}
